@@ -263,7 +263,7 @@ nav a:hover {
 
 .about-skills ul {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   list-style: none;
 }
@@ -456,6 +456,7 @@ footer a:hover {
     gap: 16px;
   }
 
+  /* Sobre mim */
   #sobre {
     padding: 48px 20px;
   }
@@ -466,6 +467,20 @@ footer a:hover {
   #sobre .about-content {
     grid-template-columns: 1fr;
     gap: 32px;
+  }
+
+  #sobre .about-skills ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  #sobre .about-skills li {
+    padding: 12px 8px;
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+  }
+  #sobre .about-skills h3,
+  #sobre .about-text h3 {
+    font-size: 1.3rem;
   }
   #contato {
     padding: 48px 20px;
@@ -488,6 +503,7 @@ footer a:hover {
   #contato .contact-card i {
     font-size: 1.5rem;
   }
+
   footer {
     flex-direction: column;
     justify-content: center;
